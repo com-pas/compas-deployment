@@ -10,7 +10,7 @@ Resource        ./general-config.robot
 # Variables of Selectors commonly used.
 ${menu-selector}                mwc-drawer[id='menu']
 ${menu-button}                  mwc-icon-button[label="Menu"]
-${nav-selector}                 mwc-top-app-bar-fixed
+${nav-selector}                 compas-layout header
 ${dialog-selector}              wizard-dialog
 ${substation-editor-selector}   substation-editor:first-child > action-pane
 
